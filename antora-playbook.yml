@@ -12,8 +12,8 @@ site:
     site_home_label: Desktop Tooling home
     header_doc_title: Desktop Tooling Docs
     site_nav_tree: 'true'
-    site_nav_tree_include: home,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
-    site_nav_tree_order: home,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
+    site_nav_tree_include: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
+    site_nav_tree_order: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
 
 urls:
   html_extension_style: indexify
@@ -28,6 +28,7 @@ antora:
         enabled: true
         include:
           - home
+          - perfalyzer
           - activity-map-shell
           - thumbelina
           - svgesus
@@ -37,6 +38,7 @@ antora:
           - desktop-assistant-ai
         order:
           - home
+          - perfalyzer
           - activity-map-shell
           - thumbelina
           - svgesus
@@ -52,6 +54,9 @@ content:
   sources:
     - url: ./
       branches: HEAD
+      start_path: docs
+    - url: https://github.com/Desktop-Tooling/perfalyzer.git
+      branches: [main]
       start_path: docs
     - url: https://github.com/Desktop-Tooling/activity-map-shell.git
       branches: [main]

@@ -20,6 +20,7 @@ Desktop Tooling builds focused utilities that improve everyday Windows desktop w
 == Projects
 
 * xref:home::index.adoc[Home] — This portal and catalog for the complete Desktop Tooling documentation set.
+* xref:perfalyzer::index.adoc[Perfalyzer] — A frame-timing lag and hitch analyzer plus Vanguard-safe Windows display diagnostics (D/LDC2 engine and Tauri desktop GUI).
 * xref:activity-map-shell::index.adoc[Activity Map Shell] — A Windows activity map for arranging process and window blocks, launching apps, and returning to attached windows.
 * xref:thumbelina::index.adoc[Thumbelina] — A multiboot USB manager for live ISOs, thin Btrfs installations, or both on one drive.
 * xref:svgesus::index.adoc[SVGesus] — A Windows shell extension that renders SVG files as File Explorer thumbnails.
