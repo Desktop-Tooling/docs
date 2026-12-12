@@ -14,6 +14,12 @@ Audience:: {page-audience}
 ****
 endif::[]
 
+== 2026-12-12
+
+=== Facto v0.5 and Valentus 4
+
+* Moved the hub from the rolling Facto `v0.2` line and the Valentus `v2` bundle to the rolling Facto `v0.5` line (currently 0.5.14) and the rolling Valentus `v4` bundle (currently 4.3.10), and refreshed the lockfile. The hub's Valentus 2 supplemental UI was updated for Valentus 4: the breadcrumbs override uses the `valentus-*` classes and helpers and keeps hiding the component menu while the site-nav-tree sidebar is on, the footer scripts load the Valentus 4 scripts instead of the removed `site-dark-mode.js` and `site-adt-accordion.js`, the paint-hold and reading-width/font-size boot use the `valentus` names, the brand logo rule targets `.valentus-header-logo`, and the footer includes the light/dark toggle slot.
+
 == 2026-09-15 — Mast version dropdown shows `~`
 
 * Hub `breadcrumbs` supplemental no longer falls back to **Default** / raw Antora `default` for unversioned components; uses Valentus `adt-version-label` (**Version** on the button, `~` in the menu).
