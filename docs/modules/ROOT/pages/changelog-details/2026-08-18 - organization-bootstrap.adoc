@@ -1,5 +1,8 @@
-= Organization bootstrap
-:date: 2026-08-18
+:hide-page:
+:navtree-parent: changelog.adoc
+= 2026-08-18
+
+== Organization bootstrap
 
 Public Antora documentation hub for Desktop Tooling. Valentus v2 UI, Lunr plus antora-search-chat, KaTeX math on every page, and starting topics for division of labor, principles, and the first catalog.
 

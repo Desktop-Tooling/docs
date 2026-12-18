@@ -1,4 +1,7 @@
-= Piles daily-driver
-:date: 2026-08-19
+:hide-page:
+:navtree-parent: changelog.adoc
+= 2026-08-19
+
+== Piles daily-driver
 
 Desktop Tooling owns the Piles mail client (IMAP, cache, Avalonia). HCI Nerdz keeps the UX pattern and demos.

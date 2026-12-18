@@ -1,70 +1,20 @@
 = Changelog
-:description: Timeline of functional changes to the Desktop Tooling docs hub.
+:navtitle: Changelog
+:description: Combined four-scope changelog index across Desktop Tooling components, org-wide milestones, docs site updates, and satellite repositories.
+:toclevels: 3
+:changelog-scope: hub
 :page-aliases: desktop-tooling:ROOT:changelog.adoc
-:page-audience: Maintainers and readers tracking Desktop Tooling documentation changes
-:page-usage-context: Documentation hub changelog timeline
+:page-audience: Maintainers and readers tracking Desktop Tooling changes
+:page-usage-context: Combined hub changelog timeline
 :page-orig-author: Ryan Johnson
-:page-last-author: Cursor agent on behalf of Ryan Johnson
-:page-last-edited: 2026-09-15
+:page-last-author: Ryan Johnson
+:page-last-edited: 2026-12-18
 
-ifndef::page-context-active[]
-[.page-context.page-context-lead]
-****
-Audience:: {page-audience}
-****
-endif::[]
+This hub separates Desktop Tooling changelogs into four explicit scopes:
 
-== 2026-12-12
+* **Org-Wide** (xref:changelog/org.adoc[Org-Wide Changelog]) — organization-level decisions, scope boundaries, branding, and cross-project milestones.
+* **Docs Site** (xref:changelog/site.adoc[Docs Site Changelog]) — documentation portal, Facto stack, Valentus theme, and playbook updates.
+* **Project Components** — per-project version and feature releases inside each wired Antora component.
+* **Satellite Repositories** — standalone utilities and apps without a wired Antora component, cross-linked via `docs/satellites.yml`.
 
-=== Facto v0.5 and Valentus 4
-
-* Moved the hub from the rolling Facto `v0.2` line and the Valentus `v2` bundle to the rolling Facto `v0.5` line (currently 0.5.14) and the rolling Valentus `v4` bundle (currently 4.3.10), and refreshed the lockfile. The hub's Valentus 2 supplemental UI was updated for Valentus 4: the breadcrumbs override uses the `valentus-*` classes and helpers and keeps hiding the component menu while the site-nav-tree sidebar is on, the footer scripts load the Valentus 4 scripts instead of the removed `site-dark-mode.js` and `site-adt-accordion.js`, the paint-hold and reading-width/font-size boot use the `valentus` names, the brand logo rule targets `.valentus-header-logo`, and the footer includes the light/dark toggle slot.
-
-== 2026-09-15 — Mast version dropdown shows `~`
-
-* Hub `breadcrumbs` supplemental no longer falls back to **Default** / raw Antora `default` for unversioned components; uses Valentus `adt-version-label` (**Version** on the button, `~` in the menu).
-
-== 2026-09-10 — page-context 0.6.6 author spacing
-
-* Bump `@antora-supplemental/page-context` to `v0.6.6` so the linked name, circular avatar, and `via \{product}` stay separated in the lead byline and footer author cells.
-
-== 2026-09-10 — page-context 0.6.3 author chrome
-
-* Bump `@antora-supplemental/page-context` to `v0.6.3` (linked name, circular avatar, then plain `via {product}`).
-
-== 2026-09-10 — Publish robots.txt with sitemap
-
-* Antora `site.robots` now emits `/robots.txt` with an absolute `Sitemap:` line for the production host.
-
-== 2026-09-07 — Brand mark redraw
-
-* Synced the docs header and component image to the canonical two-pane desktop window and hex-drive socket glyph.
-
-== 2026-09-07 — Component catalog
-
-* Renamed the portal component to Home and moved the complete eight-component catalog onto its landing page.
-* Added every catalog project as a first-class Antora component in the curated navigation tree.
-* Adopted the current Facto extension and companion UI defaults.
-
-== 2026-09-02 — OPR boundary note
-
-* xref:division-of-labor.adoc[Division of labor]: Open Provider Registry / machine-local model discovery belongs in Dev-Centr (`uniprovider`), not Desktop Tooling.
-
-== 2026-09-02 — Tool-run stakeholder boundary
-
-* xref:division-of-labor.adoc[Division of labor]: OpenShellOrg owns Tool Run bus; HCI owns programmer-POV patterns; Desktop Tooling may supply OS flash/tray helpers only; Dev-Centr embeds the library in agent harnesses.
-
-== 2026-08-18 — Organization bootstrap
-
-* Public Antora hub with Valentus v2, Lunr, search-chat, and KaTeX.
-* Pages for division of labor, principles, and the first catalog.
-* Details: the org `.github` changelog records the same date.
-
-ifndef::page-context-active[]
-[.page-context.page-context-footer]
-****
-Original author:: {page-orig-author}
-Latest contributor:: {page-last-author}
-Last updated:: {page-last-edited}
-****
-endif::[]
+// changelog-aggregator:insert

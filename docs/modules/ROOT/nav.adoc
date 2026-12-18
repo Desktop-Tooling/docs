@@ -2,3 +2,5 @@
 * xref:principles.adoc[Principles]
 * xref:spatial-browser.adoc[spatial-browser]
 * xref:changelog.adoc[Changelog]
+** xref:changelog/org.adoc[Org-Wide]
+** xref:changelog/site.adoc[Docs Site]

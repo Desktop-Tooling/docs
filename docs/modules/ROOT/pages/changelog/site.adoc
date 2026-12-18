@@ -1,0 +1,92 @@
+= Docs Site Changelog
+:navtitle: Docs Site
+:description: Timeline of functional changes to the Desktop Tooling docs site and build stack.
+:toclevels: 3
+:changelog-scope: site
+:page-audience: Maintainers and readers tracking Desktop Tooling docs site changes
+:page-usage-context: Docs site infrastructure changelog timeline
+:page-orig-author: Ryan Johnson
+:page-last-author: Ryan Johnson
+:page-last-edited: 2026-12-18
+
+This page tracks functional changes to the Desktop Tooling Antora docs site, playbook, Facto stack, and supplemental UI.
+
+== 2026-12-18
+
+=== Four-scope changelog aggregator and Facto v0.5.18
+
+* Updated `@antora-supplemental/facto-stack` to `v0.5.18`, bundling `@antora-supplemental/changelog-aggregator` `v0.1.2`.
+* Split hub changelogs into four scopes: xref:changelog/org.adoc[Org-Wide], xref:changelog/site.adoc[Docs Site], project components, and satellite repositories (`docs/satellites.yml`).
+* Consolidated root `CHANGELOG.adoc` and `changelog-details/` into the Antora `home` component.
+
+== 2026-12-12
+
+=== Facto v0.5 and Valentus 4
+
+* Moved the hub from the rolling Facto `v0.2` line and the Valentus `v2` bundle to the rolling Facto `v0.5` line (currently 0.5.14) and the rolling Valentus `v4` bundle (currently 4.3.10), and refreshed the lockfile.
+* Updated the Valentus 2 supplemental UI overrides for Valentus 4 (`valentus-*` breadcrumbs classes, Valentus 4 footer scripts and light/dark toggle slot, `valentus` FOUC/preference names, and `.valentus-header-logo`).
+
+== 2026-12-01
+
+=== Perfalyzer component in hub
+
+* Registered `perfalyzer` in `antora-playbook.yml` and the `home` portal catalog.
+
+== 2026-10-22
+
+=== Rolling Facto v0.2 pin
+
+* Floated `@antora-supplemental/facto-stack` on `#v0.2` (replacing explicit patch pins).
+
+== 2026-10-19
+
+=== Facto compose pack and local content sources
+
+* Adopted `@antora-supplemental/facto-stack` (`v0.2.34`, hub profile) and removed `antora-playbook-local.yml`; added `.antora-source-id` for local clone discovery.
+
+== 2026-09-15
+
+=== Mast version dropdown and page-edit 0.2.4
+
+* Hub `breadcrumbs` supplemental no longer falls back to **Default** / raw Antora `default` for unversioned components; uses Valentus `valentus-version-label` (**Version** on the button, `~` in the menu).
+* Pinned `@antora-supplemental/page-edit` to `v0.2.4` so component start pages show the Source | View | Edit row.
+
+== 2026-09-14
+
+=== page-edit 0.2.3 DOCTYPE fix
+
+* Pinned `@antora-supplemental/page-edit` to `v0.2.3` so View | Edit is not prepended before the HTML DOCTYPE.
+
+== 2026-09-10
+
+=== page-context 0.6.6 and 0.6.3 author chrome
+
+* Bumped `@antora-supplemental/page-context` to `v0.6.6` (spacing between linked name, circular avatar, and ``via +pass:[{product}]+``).
+
+=== Publish robots.txt with sitemap
+
+* Antora `site.robots` emits `/robots.txt` with an absolute `Sitemap:` line for the production host.
+
+== 2026-09-07
+
+=== Brand mark redraw
+
+* Synced the docs header and component image to the canonical two-pane desktop window and hex-drive socket glyph.
+
+=== Component catalog
+
+* Renamed the portal component to Home and moved the complete eight-component catalog onto its landing page.
+* Added every catalog project as a first-class Antora component in the curated navigation tree.
+* Adopted the current Facto extension and companion UI defaults.
+
+=== Thumbdrive Multiboot docs
+
+* Wired `Thumbdrive-Multiboot` (renamed to `Thumbelina`) Antora component into the hub playbook.
+* Detail: xref:changelog-details/2026-09-07 - thumbdrive-multiboot.adoc[Thumbdrive Multiboot docs].
+
+== 2026-08-18
+
+=== Organization bootstrap
+
+* Public Antora hub with Valentus v2, Lunr, search-chat, and KaTeX.
+* Pages for division of labor, principles, and the first catalog.

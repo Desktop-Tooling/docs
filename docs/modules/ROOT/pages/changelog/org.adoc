@@ -1,0 +1,60 @@
+= Org-Wide Changelog
+:navtitle: Org-Wide
+:description: Organization-level milestones, boundaries, and branding changes across Desktop Tooling.
+:toclevels: 3
+:changelog-scope: org
+:page-audience: Maintainers and contributors across Desktop Tooling repositories
+:page-usage-context: Organization-wide changelog timeline
+:page-orig-author: Ryan Johnson
+:page-last-author: Ryan Johnson
+:page-last-edited: 2026-12-18
+
+This page tracks organization-level decisions, division-of-labor boundaries, branding, and cross-project milestones across https://github.com/Desktop-Tooling[Desktop-Tooling].
+
+== 2026-12-18
+
+=== Four-scope changelog layout and satellite cross-links
+
+* Standardized Desktop Tooling documentation onto four changelog scopes: org-wide, docs site, project components, and satellite repositories (`docs/satellites.yml`).
+* Migrated wired Antora project changelogs (`Thumbelina`, `svgesus`, `explorer-refresh-thumbcache`, `Windows-Theme-Autochanger`, `Desktop-Assistant-AI`) into their Antora modules and cross-linked satellite repositories (`notorious`, `multimux`, `audio-device-duplicator`, `secure-voice-changer`, `nocturne`, `grammaton-ui-shell`, `Desktop-Tooling.github.io`).
+
+== 2026-11-20
+
+=== Default docs template pointer
+
+* Recorded the suggested default docs template from `dev-centr/agent-rules` in `Desktop-Tooling/.github`.
+
+== 2026-09-07
+
+=== Organization mark redraw
+
+* Replaced the organization mark with the two-pane desktop window carrying a hex-drive socket (`logo-mark.svg`, `logo-glyph-mono.svg`, PNGs, and `favicon.ico`).
+
+== 2026-09-02
+
+=== OPR boundary note
+
+* xref:division-of-labor.adoc[Division of labor]: Open Provider Registry and machine-local model discovery belong in Dev-Centr (`uniprovider`), not Desktop Tooling.
+
+=== Tool-run stakeholder boundary
+
+* xref:division-of-labor.adoc[Division of labor]: OpenShellOrg owns the Tool Run bus; HCI Nerdz owns programmer-POV patterns; Desktop Tooling may supply OS flash/tray helpers only; Dev-Centr embeds the library in agent harnesses.
+
+== 2026-08-19
+
+=== Spatial browser fork
+
+* Chromium fork scaffold for spatial web windows (workspace grouping, parent-relative always-on-top).
+* Detail: xref:changelog-details/2026-08-19 - spatial-browser.adoc[Spatial browser fork scaffold].
+
+=== Piles daily-driver
+
+* Division of labor: Piles installed client lives in Desktop Tooling; HCI Nerdz keeps the canvas/sentiment pattern.
+* Detail: xref:changelog-details/2026-08-19 - piles-app.adoc[Piles daily-driver].
+
+== 2026-08-18
+
+=== Organization bootstrap
+
+* Established the public Desktop Tooling organization profile, mark, welcome portal, and Antora docs hub.
+* Detail: xref:changelog-details/2026-08-18 - organization-bootstrap.adoc[Organization bootstrap].

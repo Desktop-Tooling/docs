@@ -1,0 +1,51 @@
+satellites:
+  - repo: Desktop-Tooling/notorious
+    title: Notorious
+    url: https://github.com/Desktop-Tooling/notorious
+    changelogUrl: https://github.com/Desktop-Tooling/notorious/blob/main/CHANGELOG.adoc
+    section: Notes & Productivity
+    latestDate: "2026-12-18"
+    summary: ClearType I-beam fix, segmented undo/redo, right-click context menus, and + New dropdown (0.6.0).
+  - repo: Desktop-Tooling/multimux
+    title: Multimux
+    url: https://github.com/Desktop-Tooling/multimux
+    changelogUrl: https://github.com/Desktop-Tooling/multimux/blob/main/CHANGELOG.adoc
+    section: Audio & Media
+    latestDate: "2026-12-18"
+    summary: Updated dew 0.1.16 and dui 0.1.15 dependencies (v0.2.1).
+  - repo: Desktop-Tooling/audio-device-duplicator
+    title: Audio Device Duplicator
+    url: https://github.com/Desktop-Tooling/audio-device-duplicator
+    changelogUrl: https://github.com/Desktop-Tooling/audio-device-duplicator/blob/main/CHANGELOG.adoc
+    section: Audio & Media
+    latestDate: "2026-12-18"
+    summary: Updated dew 0.1.16 and dui 0.1.15 dependencies (v0.1.1).
+  - repo: Desktop-Tooling/secure-voice-changer
+    title: Secure Voice Changer
+    url: https://github.com/Desktop-Tooling/secure-voice-changer
+    changelogUrl: https://github.com/Desktop-Tooling/secure-voice-changer/blob/main/CHANGELOG.adoc
+    section: Audio & Media
+    latestDate: "2026-12-18"
+    summary: Updated dew 0.1.16 and dui 0.1.15 dependencies (v0.1.1).
+  - repo: Desktop-Tooling/grammaton-ui-shell
+    title: Grammaton UI Shell
+    url: https://github.com/Desktop-Tooling/grammaton-ui-shell
+    changelogUrl: https://github.com/Desktop-Tooling/grammaton-ui-shell/blob/main/CHANGELOG.adoc
+    section: Windowing & Shells
+    latestDate: "2026-12-18"
+    summary: Updated dew 0.1.16 and dui 0.1.15 dependencies.
+  - repo: Desktop-Tooling/nocturne
+    title: Nocturne
+    url: https://github.com/Desktop-Tooling/nocturne
+    changelogUrl: https://github.com/Desktop-Tooling/nocturne/blob/main/CHANGELOG.adoc
+    section: Desktop Utilities
+    latestDate: "2026-12-07"
+    summary: Added standardized Updates & Diagnostics settings panel and latest.json release feed.
+  - repo: Desktop-Tooling/Desktop-Tooling.github.io
+    title: Desktop-Tooling.github.io
+    url: https://github.com/Desktop-Tooling/Desktop-Tooling.github.io
+    changelogUrl: https://github.com/Desktop-Tooling/Desktop-Tooling.github.io/blob/main/CHANGELOG.adoc
+    docsRef: https://desktop-tooling.github.io/
+    section: Org Site
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; SolidStart org portal.
