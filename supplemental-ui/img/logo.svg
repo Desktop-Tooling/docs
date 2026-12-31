@@ -1,26 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Desktop Tooling glyph - isolated mark, transparent background, no app tile.
-  A two-pane desktop window (title bar + navigation pane + content pane) with a
-  hex-drive socket set into the content pane: the workspace, and the tool that
-  drives it. Single amber value so the mark holds on light and dark surfaces.
+  Two cascaded OS desktop windows: a bold two-pane Explorer foreground window
+  (solid title bar, left navigation rail, square main canvas pane) offset
+  in front of a matching rear desktop window across a uniform occlusion gap.
+  Single amber value so the mark holds crisply on light and dark surfaces.
   Geometry is shared with desktop-tooling-mark.svg and desktop-tooling-glyph-mono.svg.
 -->
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 120 100"
-     width="120" height="100"
+     viewBox="0 0 128 128"
+     width="128" height="128"
      role="img"
      aria-label="Desktop Tooling">
   <title>Desktop Tooling</title>
-  <desc>A two-pane desktop window with a hex-drive socket set into its content pane.</desc>
+  <desc>Two cascaded desktop windows with a two-pane Explorer layout in the foreground window.</desc>
   <g fill="#E8A838">
-    <!-- window frame -->
-    <rect x="9.25" y="9.25" width="101.5" height="81.5" rx="8" fill="none" stroke="#E8A838" stroke-width="8.5"/>
-    <!-- title bar -->
-    <path d="M 5 25.5 V 17.25 A 12.25 12.25 0 0 1 17.25 5 H 102.75 A 12.25 12.25 0 0 1 115 17.25 V 25.5 Z"/>
-    <!-- pane divider -->
-    <rect x="35" y="25.5" width="6" height="61"/>
-    <!-- hex-drive socket: relieved outer collar, broached bore -->
-    <path fill-rule="evenodd" d="M 96.74 54.25 A 3.5 3.5 0 0 1 96.74 57.75 L 86.76 75.035 A 3.5 3.5 0 0 1 83.729 76.785 L 63.771 76.785 A 3.5 3.5 0 0 1 60.74 75.035 L 50.76 57.75 A 3.5 3.5 0 0 1 50.76 54.25 L 60.74 36.965 A 3.5 3.5 0 0 1 63.771 35.215 L 83.729 35.215 A 3.5 3.5 0 0 1 86.76 36.965 Z M 85.817 55.25 A 1.5 1.5 0 0 1 85.817 56.75 L 80.433 66.076 A 1.5 1.5 0 0 1 79.134 66.826 L 68.366 66.826 A 1.5 1.5 0 0 1 67.067 66.076 L 61.683 56.75 A 1.5 1.5 0 0 1 61.683 55.25 L 67.067 45.924 A 1.5 1.5 0 0 1 68.366 45.174 L 79.134 45.174 A 1.5 1.5 0 0 1 80.433 45.924 Z"/>
+    <!-- rear desktop window (87x71, offset +25/-25, clipped by 9px halo) -->
+    <path d="M 45 16 H 108 A 12 12 0 0 1 120 28 V 75 A 12 12 0 0 1 108 87 H 104 V 53 A 21 21 0 0 0 83 32 H 33 V 28 A 12 12 0 0 1 45 16 Z"/>
+    <!-- foreground two-pane desktop window (87x71, 22px title bar, 11px walls, 9px divider) -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M 20 41 H 83 A 12 12 0 0 1 95 53 V 100 A 12 12 0 0 1 83 112 H 20 A 12 12 0 0 1 8 100 V 53 A 12 12 0 0 1 20 41 Z M 19 63 V 98 A 3 3 0 0 0 22 101 H 37 V 63 Z M 46 63 V 101 H 81 A 3 3 0 0 0 84 98 V 63 Z"/>
   </g>
 </svg>
