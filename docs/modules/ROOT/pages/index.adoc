@@ -28,7 +28,7 @@ Desktop Tooling builds focused utilities that improve everyday Windows desktop w
 * xref:windows-theme-autochanger::index.adoc[Windows Theme Autochanger] — A Windows background service and tray app that switches light and dark themes on a schedule.
 * xref:nikon-camera-bridge::index.adoc[Nikon Camera Bridge] — A Windows-first bridge toward Nikon USB video, a virtual camera, and HTTP camera controls.
 * xref:desktop-assistant-ai::index.adoc[Desktop Assistant AI] — An experimental Windows assistant for coding and desktop guidance using screenshots, speech, and AI models.
-* xref:screen-snap::index.adoc[Screen Snap] — A Windows screenshot and markup tool with Draw and Hold shapes and on-image text.
+* xref:screen-snap::index.adoc[Screen Snapper] — A Windows screenshot and markup tool with Draw and Hold shapes and on-image text.
 
 == Scope
 

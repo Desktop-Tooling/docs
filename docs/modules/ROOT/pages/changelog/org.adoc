@@ -13,6 +13,10 @@ This page tracks organization-level decisions, division-of-labor boundaries, bra
 
 == 2026-12-31
 
+=== Screen Snapper display name
+
+* The docs hub catalog now lists the Windows capture and markup app as Screen Snapper. The Antora component and repository stay `screen-snap`.
+
 === Screen Snap screenshot app joins the catalog
 
 * Added the Screen Snap Antora component for the Windows capture and markup app, including Draw and Hold shapes and on-image text. The repository was first published as `snip` and renamed to `screen-snap`.
