@@ -13,9 +13,9 @@ This page tracks organization-level decisions, division-of-labor boundaries, bra
 
 == 2026-12-31
 
-=== Snip screenshot app joins the catalog
+=== Screen Snap screenshot app joins the catalog
 
-* Added the Snip Antora component for the Windows capture and markup app, including Draw and Hold shapes and on-image text.
+* Added the Screen Snap Antora component for the Windows capture and markup app, including Draw and Hold shapes and on-image text. The repository was first published as `snip` and renamed to `screen-snap`.
 
 == 2026-12-18
 

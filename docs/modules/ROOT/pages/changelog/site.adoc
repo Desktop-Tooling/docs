@@ -13,9 +13,9 @@ This page tracks functional changes to the Desktop Tooling Antora docs site, pla
 
 == 2026-12-31
 
-=== Wire Snip into the docs hub
+=== Wire Screen Snap into the docs hub
 
-* Added `Desktop-Tooling/snip` to the Antora playbook content sources and site navigation tree.
+* Added `Desktop-Tooling/screen-snap` to the Antora playbook content sources and site navigation tree. The component was first wired as `snip`.
 
 == 2026-12-18
 
