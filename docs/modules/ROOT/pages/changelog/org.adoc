@@ -7,9 +7,15 @@
 :page-usage-context: Organization-wide changelog timeline
 :page-orig-author: Ryan Johnson
 :page-last-author: Ryan Johnson
-:page-last-edited: 2026-12-31
+:page-last-edited: 2027-01-01
 
 This page tracks organization-level decisions, division-of-labor boundaries, branding, and cross-project milestones across https://github.com/Desktop-Tooling[Desktop-Tooling].
+
+== 2027-01-01
+
+=== Pandoc GUI joins Desktop Tooling
+
+* Pandoc GUI moved from the personal account to Desktop-Tooling/pandoc-gui and is listed as a satellite repository.
 
 == 2026-12-31
 

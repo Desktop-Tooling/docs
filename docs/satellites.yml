@@ -1,4 +1,11 @@
 satellites:
+  - repo: Desktop-Tooling/pandoc-gui
+    title: Pandoc GUI
+    url: https://github.com/Desktop-Tooling/pandoc-gui
+    changelogUrl: https://github.com/Desktop-Tooling/pandoc-gui/blob/main/CHANGELOG.adoc
+    section: Desktop Utilities
+    latestDate: "2027-01-01"
+    summary: Moved the native Pandoc converter into Desktop Tooling.
   - repo: Desktop-Tooling/notorious
     title: Notorious
     url: https://github.com/Desktop-Tooling/notorious
