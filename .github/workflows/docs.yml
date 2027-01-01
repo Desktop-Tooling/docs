@@ -48,6 +48,8 @@ jobs:
           setup_pnpm: false
           setup_node: false
           create_nojekyll: true
+      - name: Publish old Snip URL redirects at the site root
+        run: node scripts/publish-root-redirects.mjs "${{ steps.antora.outputs.site-path }}"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ steps.antora.outputs.site-path }}

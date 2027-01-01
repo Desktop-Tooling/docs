@@ -3,8 +3,8 @@
   "private": true,
   "packageManager": "pnpm@10.33.0",
   "scripts": {
-    "build": "antora antora-playbook.yml",
-    "docs": "antora antora-playbook.yml",
+    "build": "antora antora-playbook.yml && node scripts/publish-root-redirects.mjs",
+    "docs": "antora antora-playbook.yml && node scripts/publish-root-redirects.mjs",
     "format": "dprint fmt",
     "format:check": "dprint check"
   },

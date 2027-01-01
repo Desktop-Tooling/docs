@@ -16,7 +16,7 @@ This page tracks functional changes to the Desktop Tooling Antora docs site, pla
 === Wire Screen Snap into the docs hub
 
 * Added `Desktop-Tooling/screen-snap` to the Antora playbook content sources and site navigation tree. The component was first wired as `snip`.
-* Old `/docs/snip/` URLs redirect to the Screen Snap pages.
+* Old `/docs/snip/` URLs redirect to the Screen Snap pages. The published site copies those redirects from the Antora UI directory to the public `/docs/snip/` paths.
 
 == 2026-12-18
 

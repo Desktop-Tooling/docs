@@ -10,6 +10,8 @@
 !dprint.jsonc
 !antora-playbook.yml
 !antora-playbook-local.yml
+!scripts/
+!scripts/**
 !docs/
 !docs/**
 !supplemental-ui/
