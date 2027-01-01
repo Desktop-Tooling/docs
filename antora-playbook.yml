@@ -12,8 +12,8 @@ site:
     site_home_label: Desktop Tooling home
     header_doc_title: Desktop Tooling Docs
     site_nav_tree: 'true'
-    site_nav_tree_include: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
-    site_nav_tree_order: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai
+    site_nav_tree_include: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai,snip
+    site_nav_tree_order: home,perfalyzer,activity-map-shell,thumbelina,svgesus,explorer-refresh-thumbcache,windows-theme-autochanger,nikon-camera-bridge,desktop-assistant-ai,snip
 
 urls:
   html_extension_style: indexify
@@ -36,6 +36,7 @@ antora:
           - windows-theme-autochanger
           - nikon-camera-bridge
           - desktop-assistant-ai
+          - snip
         order:
           - home
           - perfalyzer
@@ -46,6 +47,7 @@ antora:
           - windows-theme-autochanger
           - nikon-camera-bridge
           - desktop-assistant-ai
+          - snip
       pageContextAntora:
         component: home
         path: keywords
@@ -77,6 +79,9 @@ content:
       branches: [main]
       start_path: docs
     - url: https://github.com/Desktop-Tooling/Desktop-Assistant-AI.git
+      branches: [main]
+      start_path: docs
+    - url: https://github.com/Desktop-Tooling/snip.git
       branches: [main]
       start_path: docs
 

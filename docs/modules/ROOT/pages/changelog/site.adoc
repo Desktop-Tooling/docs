@@ -7,9 +7,15 @@
 :page-usage-context: Docs site infrastructure changelog timeline
 :page-orig-author: Ryan Johnson
 :page-last-author: Ryan Johnson
-:page-last-edited: 2026-12-18
+:page-last-edited: 2026-12-31
 
 This page tracks functional changes to the Desktop Tooling Antora docs site, playbook, Facto stack, and supplemental UI.
+
+== 2026-12-31
+
+=== Wire Snip into the docs hub
+
+* Added `Desktop-Tooling/snip` to the Antora playbook content sources and site navigation tree.
 
 == 2026-12-18
 

@@ -6,7 +6,7 @@
 :page-usage-context: Portal and complete product documentation catalog
 :page-orig-author: Ryan Johnson
 :page-last-author: Cursor agent on behalf of Ryan Johnson
-:page-last-edited: 2026-09-07
+:page-last-edited: 2026-12-31
 
 ifndef::page-context-active[]
 [.page-context.page-context-lead]
@@ -28,6 +28,7 @@ Desktop Tooling builds focused utilities that improve everyday Windows desktop w
 * xref:windows-theme-autochanger::index.adoc[Windows Theme Autochanger] — A Windows background service and tray app that switches light and dark themes on a schedule.
 * xref:nikon-camera-bridge::index.adoc[Nikon Camera Bridge] — A Windows-first bridge toward Nikon USB video, a virtual camera, and HTTP camera controls.
 * xref:desktop-assistant-ai::index.adoc[Desktop Assistant AI] — An experimental Windows assistant for coding and desktop guidance using screenshots, speech, and AI models.
+* xref:snip::index.adoc[Snip] — A Windows screenshot and markup tool with Draw and Hold shapes and on-image text.
 
 == Scope
 
